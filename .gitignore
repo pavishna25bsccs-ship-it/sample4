@@ -1,0 +1,21 @@
+# PackSmart / Common-Template root .gitignore
+
+# Logs & local session data
+*.log
+setup/keylogger/Windows/logs/*
+!setup/keylogger/Windows/logs/.gitkeep
+
+# Compiled local helper binaries
+setup/keylogger/Windows/*.exe
+
+# Android / Flutter machine-specific & signing files
+Source-Code/android/local.properties
+Source-Code/android/key.properties
+**/*.keystore
+**/*.jks
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/

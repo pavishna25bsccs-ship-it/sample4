@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "PackSmart (Debug — Selected Device)",
+      "cwd": "${workspaceFolder}/Source-Code",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "PackSmart (Chrome Web :8080)",
+      "cwd": "${workspaceFolder}/Source-Code",
+      "request": "launch",
+      "type": "dart",
+      "args": ["-d", "chrome", "--web-port=8080"]
+    },
+    {
+      "name": "PackSmart (Profile Mode)",
+      "cwd": "${workspaceFolder}/Source-Code",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile"
+    },
+    {
+      "name": "PackSmart (Release Mode)",
+      "cwd": "${workspaceFolder}/Source-Code",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release"
+    },
+    {
+      "name": "PackSmart Tests",
+      "cwd": "${workspaceFolder}/Source-Code",
+      "request": "launch",
+      "type": "dart",
+      "program": "test/"
+    }
+  ]
+}

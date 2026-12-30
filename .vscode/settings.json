@@ -1,0 +1,31 @@
+{
+  "dart.flutterSdkPath": "C:\\src\\flutter",
+  "dart.lineLength": 100,
+  "dart.debugExternalPackageLibraries": false,
+  "dart.debugSdkLibraries": false,
+  "dart.previewFlutterUiGuides": true,
+  "dart.previewFlutterUiGuidesCustomTracking": true,
+  "editor.tabSize": 2,
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.rulers": [100],
+    "editor.selectionHighlight": false,
+    "editor.suggestSelection": "first",
+    "editor.tabCompletion": "onlySnippets",
+    "editor.wordBasedSuggestions": "off",
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit",
+      "source.organizeImports": "explicit"
+    }
+  },
+  "files.exclude": {
+    "Source-Code/.dart_tool": true,
+    "Source-Code/build": true
+  },
+  "search.exclude": {
+    "Source-Code/.dart_tool": true,
+    "Source-Code/build": true,
+    "apk/*.apk": true
+  }
+}
